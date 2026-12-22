@@ -1,0 +1,21 @@
+{
+  "name": "client-issue-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Client communication and issue tracker. Zero runtime dependencies: Node.js built-ins only.",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node server/seed.js",
+    "create-admin": "node scripts/create-admin.js",
+    "create-platform-owner": "node scripts/create-platform-owner.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "sync-roles": "node scripts/sync-roles.js",
+    "docs": "node scripts/generate-docs.js"
+  },
+  "license": "UNLICENSED"
+}

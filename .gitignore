@@ -1,0 +1,33 @@
+# Live data: never commit the database, uploads or logs.
+/data/
+*.db-journal
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.log
+node_modules/
+npm-debug.log*
+# Secrets: only the .example files belong in source control.
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+# Local runtime on this laptop
+/config/veyra.env
+/config/test-credentials.env
+/run/
+/logs/
+/backups/
+/tmp/
+# Editor and system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

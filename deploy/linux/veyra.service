@@ -1,0 +1,28 @@
+[Unit]
+Description=Veyra client issue tracker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=veyra
+Group=veyra
+WorkingDirectory=/opt/veyra/app
+EnvironmentFile=/etc/veyra/veyra.env
+ExecStart=/usr/bin/env node server/index.js
+# SIGTERM closes the HTTP server and exits; systemd waits up to TimeoutStopSec before forcing a stop.
+KillSignal=SIGTERM
+TimeoutStopSec=20
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/veyra /var/backups/veyra
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

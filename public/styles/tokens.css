@@ -1,0 +1,95 @@
+/* Veyra - styles: design tokens. Interface accents follow the Veyra brand blue; chart colours follow the dataviz reference palette
+   (series-1 blue, series-2 orange, status colours fixed in both themes). */
+
+:root {
+  color-scheme: light;
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #f0f2f5;
+  --border: #e2e5ea;
+  --border-strong: #cfd4dc;
+  --text: #1b1f24;
+  --text-2: #5b6470;
+  --text-3: #7f8896;
+  --accent: #2a5bdb;
+  --accent-ink: #ffffff;
+  --accent-soft: #eaeefe;
+  --accent-text: #1f3fb0;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --critical: #dc3c3d;
+  --serious: #f18a59;
+  --warning: #fbb315;
+  --good: #0aac23;
+  --internal-bg: #fff7df;
+  --internal-border: #ecd488;
+  --internal-ink: #6b4e00;
+  --bubble-client: #f0f2f5;
+  --bubble-staff: #e7f1fc;
+  --danger-bg: #fdecec;
+  --danger-text: #a4262a;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px rgba(16, 24, 40, 0.04);
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #111317;
+    --surface: #181b20;
+    --surface-2: #20242a;
+    --border: #2a2f37;
+    --border-strong: #3a414b;
+    --text: #eceef1;
+    --text-2: #a7afba;
+    --text-3: #7d8693;
+    --accent: #6b8cff;
+    --accent-ink: #0b1a2e;
+    --accent-soft: #1c2748;
+    --accent-text: #a9bcff;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --critical: #eb6263;
+    --serious: #f18a59;
+    --warning: #fbb315;
+    --good: #2fc24a;
+    --internal-bg: #29230f;
+    --internal-border: #5c4d1d;
+    --internal-ink: #f3d98b;
+    --bubble-client: #20242a;
+    --bubble-staff: #1b2b40;
+    --danger-bg: #3a1c1d;
+    --danger-text: #ffb4b5;
+    --shadow: none;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111317;
+  --surface: #181b20;
+  --surface-2: #20242a;
+  --border: #2a2f37;
+  --border-strong: #3a414b;
+  --text: #eceef1;
+  --text-2: #a7afba;
+  --text-3: #7d8693;
+  --accent: #6b8cff;
+  --accent-ink: #0b1a2e;
+  --accent-soft: #1c2748;
+  --accent-text: #a9bcff;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --critical: #eb6263;
+  --serious: #f18a59;
+  --warning: #fbb315;
+  --good: #2fc24a;
+  --internal-bg: #29230f;
+  --internal-border: #5c4d1d;
+  --internal-ink: #f3d98b;
+  --bubble-client: #20242a;
+  --bubble-staff: #1b2b40;
+  --danger-bg: #3a1c1d;
+  --danger-text: #ffb4b5;
+  --shadow: none;
+}
